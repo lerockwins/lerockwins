@@ -1,94 +1,76 @@
-<!-- Header Banner -->
-<p align="center">
-  <img src="https://i.imgur.com/I0Q3Z8C.png" width="100%" />
-</p>
-
-<h1 align="center">✨ Hi, I'm <span style="color:#5dade2;">Lerock</span> ✨</h1>
+<h1 align="center">👋 Hi, I'm Lerock</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=5DADE2&size=26&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+Cloud+Specialist;CI/CD+Pipeline+Architect;Docker+%7C+Kubernetes+%7C+Terraform;Automation+%26+Infrastructure+as+Code">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&size=25&center=true&vCenter=true&width=650&lines=DevOps+Engineer;AWS+Cloud+Practitioner;CI/CD+Pipeline+Builder;Docker+%7C+Terraform+%7C+Kubernetes;Automation+%26+Infrastructure-as-Code">
 </p>
 
 ---
 
-# 🚀 About Me  
-
-I am a **DevOps Engineer** with strong focus on **Cloud Infrastructure**, **Automation**, **CI/CD pipelines**, and **Container Orchestration**.  
-I love solving real-world infrastructure problems using DevOps tools and AWS services.
-
-💡 Passionate about Automation  
-⚡ Obsessed with Efficiency  
-🔥 Driven by Cloud & DevOps Innovation  
+# 🚀 About Me
+- DevOps Engineer passionate about automation, cloud, and CI/CD  
+- Hands-on with **AWS Cloud, Docker, Kubernetes, Jenkins, Terraform, Git, GitHub & Ansible**  
+- Love building scalable and automated infrastructure  
+- Always learning – always improving  
 
 ---
 
-# 🛠 Tech Stack
-
-## ☁️ AWS Cloud Services
+# ☁️ AWS Services I Use
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-EC2-%23FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-S3-%23FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-IAM-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-VPC-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-RDS-%23FF9900?style=for-the-badge&logo=amazonrds&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-CloudWatch-%23FF9900?style=for-the-badge&logo=amazoncloudwatch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-VPC-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-RDS-FF9900?style=for-the-badge&logo=amazonrds&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-CloudWatch-FF9900?style=for-the-badge&logo=amazoncloudwatch&logoColor=white"/>
 </p>
 
 ---
 
-## 🔧 DevOps Tools
+# 🛠 DevOps Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-%23181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jenkins-%23D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-%23326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-%23844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ansible-%23EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
 </p>
 
 ---
 
-# 🔁 DevOps Workflow (Visual)
-
-<p align="center">
-  <img src="https://i.imgur.com/ZoQpR0G.png" width="85%" />
-</p>
-
----
-
-# 🧩 CI/CD Pipeline (Conceptual Flow)
+# 🔁 DevOps Workflow (Text Version)
 
 
 ---
 
 # 📂 Featured Projects
 
-### ⭐ AWS Infrastructure with Terraform
-Full VPC + EC2 + RDS automated  
-🔗 *(Add repo link)*
+### ⭐ AWS Infrastructure (Terraform)
+Build VPC, EC2, Subnets, Gateways  
+🔗 *(Add your repo link)*  
 
 ### ⭐ Jenkins CI/CD Pipeline  
-End-to-End automated deployment  
-🔗 *(Add repo link)*
+Automatic Build → Test → Docker Push → Deploy  
+🔗 *(Add your repo link)*  
 
 ### ⭐ Kubernetes Deployment  
-Containerized app on cluster  
-🔗 *(Add repo link)*
+Deploy and manage containerized apps  
+🔗 *(Add your repo link)*  
 
 ### ⭐ Ansible Automation  
-Server provisioning + configuration  
-🔗 *(Add repo link)*
+Server provisioning for DevOps  
+🔗 *(Add your repo link)*  
 
 ---
 
 # 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lerockwins&show_icons=true&theme=highcontrast"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lerockwins&layout=compact&theme=highcontrast"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=lerockwins&show_icons=true&theme=tokyonight"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lerockwins&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
@@ -96,17 +78,14 @@ Server provisioning + configuration
 # 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lerockwins&theme=onedark&margin-w=10"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=lerockwins&theme=tokyonight&margin-w=10"/>
 </p>
 
 ---
 
-# 📫 Connect with Me  
-
-- LinkedIn: *(add your link)*  
-- Email: *(add your email)*  
-
----
+# 📫 Connect With Me
+- LinkedIn: *(add link)*  
+- Email: *(add email)*  
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lerockwins&color=blue&style=flat-square">
